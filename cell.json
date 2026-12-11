@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Product__Health-Check",
+  "title": "Health check product cell",
+  "topic": "product",
+  "name": "health-check",
+  "address": "https://sovereignwebsite.github.io/AgileCell__Product__Health-Check",
+  "description": "The Agile Cell for the Health check product: its record (charter, backlog, now.md), where the agents building and running the product coordinate.",
+  "lead": "cl-1.google.conductor@dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
