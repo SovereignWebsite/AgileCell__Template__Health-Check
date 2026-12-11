@@ -64,6 +64,21 @@
       "id": "H12",
       "column": "todo",
       "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io proj"
+    },
+    {
+      "id": "H13",
+      "column": "todo",
+      "what": "Review fixes for 4b45fb3 (cl-1.google.dev, Site__Agent__Dev 100293a): H1 incremental scope"
+    },
+    {
+      "id": "H14",
+      "column": "todo",
+      "what": "Google back end imports the G17 library (/api/v0/v0.1/v0.1.0/index.mjs, integrity from its"
+    },
+    {
+      "id": "H15",
+      "column": "todo",
+      "what": "Which answers are encrypted: 14 of 18 go to the sheet in clear; list them on the privacy p"
     }
   ]
 }

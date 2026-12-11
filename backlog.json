@@ -63,6 +63,29 @@
       "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io project path",
       "owner": "cl-1.infra (seed) or this cell",
       "status": "todo"
+    },
+    {
+      "id": "H13",
+      "what": "Review fixes for 4b45fb3 (cl-1.google.dev, Site__Agent__Dev 100293a): H1 incremental scopes, include_granted_scopes false, check granted scopes; H3 host allow-list on token fetch; H4 response id in cell additional data; H6 passphrase strength; H8 additional data on key wrap; H9 errors with status; H10 trashed=false; H11 UNFORMATTED_VALUE; H7 note CSP limits",
+      "owner": "cl-1.google.conductor",
+      "status": "todo",
+      "asked": "2026-12-11T22:25Z"
+    },
+    {
+      "id": "H14",
+      "what": "Google back end imports the G17 library (/api/v0/v0.1/v0.1.0/index.mjs, integrity from its manifest) instead of its own copies (review H2)",
+      "owner": "cl-1.google.conductor",
+      "needs": "G17 push, which waits on Dinis's yes in cl-1.google.dev's session",
+      "status": "todo",
+      "asked": "2026-12-11T22:25Z"
+    },
+    {
+      "id": "H15",
+      "what": "Which answers are encrypted: 14 of 18 go to the sheet in clear; list them on the privacy page now, and propose encrypting all by default (review H5)",
+      "owner": "cl-1.google.conductor proposes",
+      "needs": "Dinis",
+      "status": "todo",
+      "asked": "2026-12-11T22:25Z"
     }
   ]
 }
