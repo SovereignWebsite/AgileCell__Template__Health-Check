@@ -79,6 +79,11 @@
       "id": "H15",
       "column": "todo",
       "what": "Which answers are encrypted: 14 of 18 go to the sheet in clear; list them on the privacy p"
+    },
+    {
+      "id": "H16",
+      "column": "todo",
+      "what": "Semgrep HC-4: seeded workflows use 9 GitHub Actions by tag, not commit hash"
     }
   ]
 }

@@ -66,7 +66,7 @@
     },
     {
       "id": "H13",
-      "what": "Review fixes for 4b45fb3 (cl-1.google.dev, Site__Agent__Dev 100293a): H1 incremental scopes, include_granted_scopes false, check granted scopes; H3 host allow-list on token fetch; H4 response id in cell additional data; H6 passphrase strength; H8 additional data on key wrap; H9 errors with status; H10 trashed=false; H11 UNFORMATTED_VALUE; H7 note CSP limits",
+      "what": "Review fixes for 4b45fb3 (cl-1.google.dev, Site__Agent__Dev 100293a): H1 incremental scopes, include_granted_scopes false, check granted scopes; H3 host allow-list on token fetch; H4 response id in cell additional data; H6 passphrase strength; H8 additional data on key wrap; H9 errors with status; H10 trashed=false; H11 UNFORMATTED_VALUE; H7 note CSP limits; Semgrep HC-1 PBKDF2 iterations bounded on unwrap; HC-3 inline styles to assets/health.css (drop 'unsafe-inline')",
       "owner": "cl-1.google.conductor",
       "status": "todo",
       "asked": "2026-12-11T22:25Z"
@@ -84,6 +84,14 @@
       "what": "Which answers are encrypted: 14 of 18 go to the sheet in clear; list them on the privacy page now, and propose encrypting all by default (review H5)",
       "owner": "cl-1.google.conductor proposes",
       "needs": "Dinis",
+      "status": "todo",
+      "asked": "2026-12-11T22:25Z",
+      "note": "also Semgrep HC-2"
+    },
+    {
+      "id": "H16",
+      "what": "Semgrep HC-4: seeded workflows use 9 GitHub Actions by tag, not commit hash",
+      "owner": "cl-1.infra (IaC seed, every site)",
       "status": "todo",
       "asked": "2026-12-11T22:25Z"
     }
