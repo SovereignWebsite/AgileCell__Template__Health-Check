@@ -62,12 +62,12 @@
     },
     {
       "id": "H12",
-      "column": "todo",
+      "column": "doing",
       "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io proj"
     },
     {
       "id": "H13",
-      "column": "todo",
+      "column": "done",
       "what": "Review fixes for 4b45fb3 (cl-1.google.dev, Site__Agent__Dev 100293a): H1 incremental scope"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "id": "H15",
-      "column": "todo",
+      "column": "doing",
       "what": "Which answers are encrypted: 14 of 18 go to the sheet in clear; list them on the privacy p"
     },
     {

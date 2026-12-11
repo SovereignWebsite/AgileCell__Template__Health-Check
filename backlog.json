@@ -62,14 +62,16 @@
       "id": "H12",
       "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io project path",
       "owner": "cl-1.infra (seed) or this cell",
-      "status": "todo"
+      "status": "doing",
+      "note": "seeded page links now relative (746f565); build.mjs injection is cl-1.infra's item 14"
     },
     {
       "id": "H13",
       "what": "Review fixes for 4b45fb3 (cl-1.google.dev, Site__Agent__Dev 100293a): H1 incremental scopes, include_granted_scopes false, check granted scopes; H3 host allow-list on token fetch; H4 response id in cell additional data; H6 passphrase strength; H8 additional data on key wrap; H9 errors with status; H10 trashed=false; H11 UNFORMATTED_VALUE; H7 note CSP limits; Semgrep HC-1 PBKDF2 iterations bounded on unwrap; HC-3 inline styles to assets/health.css (drop 'unsafe-inline')",
       "owner": "cl-1.google.conductor",
-      "status": "todo",
-      "asked": "2026-12-11T22:25Z"
+      "status": "done",
+      "asked": "2026-12-11T22:25Z",
+      "done": "Site__Template__Health-Check 746f565 (39 tests); re-review and rescan asked"
     },
     {
       "id": "H14",
@@ -84,9 +86,9 @@
       "what": "Which answers are encrypted: 14 of 18 go to the sheet in clear; list them on the privacy page now, and propose encrypting all by default (review H5)",
       "owner": "cl-1.google.conductor proposes",
       "needs": "Dinis",
-      "status": "todo",
+      "status": "doing",
       "asked": "2026-12-11T22:25Z",
-      "note": "also Semgrep HC-2"
+      "note": "privacy page lists encrypted vs clear (746f565); encrypt-all waits on Dinis"
     },
     {
       "id": "H16",

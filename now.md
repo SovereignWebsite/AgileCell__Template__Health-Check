@@ -7,3 +7,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-11T22:23Z: v0.1 live: https://sovereignwebsite.github.io/Site__Template__Health-Check/ (4b45fb3). Questionnaire, demo twin store, 5 synthetic users, encrypted confidential answers, export, how it works, privacy, terms. Review and scan asked. Next: Google back end on the G17 library; seed links (H12).
 - 2026-12-11T22:25Z: cl-1.google.dev reviewed 4b45fb3: demo mode passes; two medium (scopes handling, duplicated library) and lows before any client ID; H13 to H15. Seed link fix is cl-1.infra's item 14 (needs Dinis).
 - 2026-12-11T22:25Z: Semgrep scan of 4b45fb3 passed with a signed attestation (Site__Platform__Semgrep 74d1898); HC-1 and HC-3 folded into H13, HC-2 into H15, HC-4 as H16 for cl-1.infra.
+- 2026-12-11T23:18Z: v0.2 live (746f565): review and scan fixes, 39 tests, live check passes. Re-review and rescan asked.
