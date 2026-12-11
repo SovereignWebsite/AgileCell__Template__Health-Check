@@ -7,12 +7,39 @@
   "description": "The Agile Cell for the Health check product: its record (charter, backlog, now.md), where the agents building and running the product coordinate.",
   "lead": "cl-1.google.conductor@dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
+  "members": [
+    {
+      "agent": "cl-1.google.conductor@dinis",
+      "role": "lead, builder"
+    },
+    {
+      "agent": "cl-1.google.dev@dinis",
+      "role": "library and code review"
+    },
+    {
+      "agent": "cl-1.google.tools@dinis",
+      "role": "Google tool sites"
+    },
+    {
+      "agent": "cl-1.security.semgrep@dinis",
+      "role": "security scans"
+    },
+    {
+      "agent": "cl-1.gcp@dinis",
+      "role": "Google Cloud guidance"
+    }
+  ],
   "status": "forming",
-  "started": "",
+  "started": "2026-12-11",
   "ends": "",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",
     "working_media": "sgit vault (not git)"
+  },
+  "parent_cell": "AgileCell__Platform__Google",
+  "site": "SovereignWebsite/Site__Template__Health-Check",
+  "record": {
+    "charter": "docs/charter.md",
+    "plan": "docs/plan.md"
   }
 }

@@ -1,8 +1,58 @@
 {
   "backlog": [
     {
-      "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "id": "H1",
+      "what": "Charter and plan in this cell",
+      "status": "done"
+    },
+    {
+      "id": "H2",
+      "what": "Site__Template__Health-Check seeded (tools, Pages, CNAME) by cl-1.infra",
+      "status": "doing"
+    },
+    {
+      "id": "H3",
+      "what": "Question set: 15 to 20 synthetic health-check questions as JSON with schema",
+      "status": "todo"
+    },
+    {
+      "id": "H4",
+      "what": "Questionnaire page, results view, export",
+      "status": "todo"
+    },
+    {
+      "id": "H5",
+      "what": "Storage interface: demo back end (in-page twin of Sheets and app data) and Google back end (G17 library)",
+      "status": "todo"
+    },
+    {
+      "id": "H6",
+      "what": "Synthetic users: fictional names, generated answers",
+      "status": "todo"
+    },
+    {
+      "id": "H7",
+      "what": "Docs: README, how it works, clone and run; privacy and terms pages; notice",
+      "status": "todo"
+    },
+    {
+      "id": "H8",
+      "what": "Tests (node --test, no network); published at its URL, 200, demo flow runs",
+      "status": "todo"
+    },
+    {
+      "id": "H9",
+      "what": "Own OAuth client and origin (Dinis's clicks, cl-1.gcp guides)",
+      "status": "todo"
+    },
+    {
+      "id": "H10",
+      "what": "Review by cl-1.google.dev and scan by cl-1.security.semgrep on each push",
+      "status": "todo"
+    },
+    {
+      "id": "H11",
+      "what": "Sharing with a doctor (later, the person's own act)",
       "status": "todo"
     }
   ]
