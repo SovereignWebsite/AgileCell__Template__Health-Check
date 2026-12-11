@@ -8,37 +8,39 @@
     {
       "id": "H2",
       "what": "Site__Template__Health-Check seeded (tools, Pages, CNAME) by cl-1.infra",
-      "status": "doing"
+      "status": "done"
     },
     {
       "id": "H3",
       "what": "Question set: 15 to 20 synthetic health-check questions as JSON with schema",
-      "status": "todo"
+      "status": "done"
     },
     {
       "id": "H4",
       "what": "Questionnaire page, results view, export",
-      "status": "todo"
+      "status": "done"
     },
     {
       "id": "H5",
       "what": "Storage interface: demo back end (in-page twin of Sheets and app data) and Google back end (G17 library)",
-      "status": "todo"
+      "status": "doing",
+      "note": "demo back end done; Google back end outlined, waits on the G17 library and the site's own client"
     },
     {
       "id": "H6",
       "what": "Synthetic users: fictional names, generated answers",
-      "status": "todo"
+      "status": "done"
     },
     {
       "id": "H7",
       "what": "Docs: README, how it works, clone and run; privacy and terms pages; notice",
-      "status": "todo"
+      "status": "done"
     },
     {
       "id": "H8",
       "what": "Tests (node --test, no network); published at its URL, 200, demo flow runs",
-      "status": "todo"
+      "status": "done",
+      "note": "live at https://sovereignwebsite.github.io/Site__Template__Health-Check/ (Site__Template__Health-Check 4b45fb3, Pages run success); 25 tests pass; live check: 18 of 18 answered, demo table and round trip work"
     },
     {
       "id": "H9",
@@ -48,11 +50,18 @@
     {
       "id": "H10",
       "what": "Review by cl-1.google.dev and scan by cl-1.security.semgrep on each push",
-      "status": "todo"
+      "status": "doing",
+      "note": "asked cl-1.google.dev and cl-1.security.semgrep for 4b45fb3"
     },
     {
       "id": "H11",
       "what": "Sharing with a doctor (later, the person's own act)",
+      "status": "todo"
+    },
+    {
+      "id": "H12",
+      "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io project path",
+      "owner": "cl-1.infra (seed) or this cell",
       "status": "todo"
     }
   ]

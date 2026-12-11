@@ -12,37 +12,37 @@
     },
     {
       "id": "H2",
-      "column": "doing",
+      "column": "done",
       "what": "Site__Template__Health-Check seeded (tools, Pages, CNAME) by cl-1.infra"
     },
     {
       "id": "H3",
-      "column": "todo",
+      "column": "done",
       "what": "Question set: 15 to 20 synthetic health-check questions as JSON with schema"
     },
     {
       "id": "H4",
-      "column": "todo",
+      "column": "done",
       "what": "Questionnaire page, results view, export"
     },
     {
       "id": "H5",
-      "column": "todo",
+      "column": "doing",
       "what": "Storage interface: demo back end (in-page twin of Sheets and app data) and Google back end"
     },
     {
       "id": "H6",
-      "column": "todo",
+      "column": "done",
       "what": "Synthetic users: fictional names, generated answers"
     },
     {
       "id": "H7",
-      "column": "todo",
+      "column": "done",
       "what": "Docs: README, how it works, clone and run; privacy and terms pages; notice"
     },
     {
       "id": "H8",
-      "column": "todo",
+      "column": "done",
       "what": "Tests (node --test, no network); published at its URL, 200, demo flow runs"
     },
     {
@@ -52,13 +52,18 @@
     },
     {
       "id": "H10",
-      "column": "todo",
+      "column": "doing",
       "what": "Review by cl-1.google.dev and scan by cl-1.security.semgrep on each push"
     },
     {
       "id": "H11",
       "column": "todo",
       "what": "Sharing with a doctor (later, the person's own act)"
+    },
+    {
+      "id": "H12",
+      "column": "todo",
+      "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io proj"
     }
   ]
 }
