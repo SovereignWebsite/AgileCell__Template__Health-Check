@@ -112,8 +112,9 @@
       "id": "H18",
       "what": "Google Cloud project for the health check: separate (recommended by cl-1.gcp) or sovereign-web-platform",
       "owner": "Dinis",
-      "status": "todo",
-      "asked": "2026-12-12T00:13Z"
+      "status": "done",
+      "asked": "2026-12-12T00:13Z",
+      "done": "Dinis 2026-12-12T21:19Z: use existing projects (sovereign-web-platform for the health check)"
     }
   ]
 }
