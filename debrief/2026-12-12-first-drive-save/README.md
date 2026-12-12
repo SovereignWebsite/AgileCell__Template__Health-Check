@@ -35,7 +35,13 @@ This is evidence of the flow in one browser session. It does not establish recov
 
 Open the visit directly from the homepage. Keep the rehearsal separate from Google mode. After sign-in, offer access to existing data immediately, with a separate Drive permission step. Opening history must never create a row. Advanced mode should show the stored grid alongside a clear record of what the app read or wrote.
 
-The [first visit implementation](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1) shares storage with the original check. The [next design and inspector work](https://github.com/SovereignWebsite/Site__Template__Health-Check/tree/cg-1-google-conductor/health-check-inspector) builds on that. These are implementation references, separate from the screenshots above.
+The [first visit implementation](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/1) shares storage with the original check. The [redesign and inspector PR](https://github.com/SovereignWebsite/Site__Template__Health-Check/pull/3) builds on that. These are implementation references, separate from the screenshots above.
+
+## Follow-up on the deployed rehearsal
+
+On 12 December we checked [the public rehearsal](https://health-check.template.sovereignweb.site/visit/) in Chrome on [v0.1.9, revision 02e9c29](https://github.com/SovereignWebsite/Site__Template__Health-Check/commit/02e9c299a3a6edea199863d12cba8567b8295d02). It recovered all 18 fictional answers after an encrypted save. We selected one answer, checked that the reader saw only that answer and removed access. The reader lost access and the original history still contained exactly one check.
+
+This was a browser test of simulated storage and reader permissions. The Google-backed test above is a separate observation. The new inspector also passed offline tests on both row formats, including reading before unlock and opening a local export after unlock, without writing another row.
 
 ## Next proof for either team
 
