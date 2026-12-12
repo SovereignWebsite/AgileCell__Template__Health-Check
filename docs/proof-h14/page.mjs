@@ -1,3 +1,5 @@
+// TEST ONLY, never for real data: window.name carries the synthetic snapshot across one same-origin reload
+// and is cleared on read. Do not copy this pattern into the product (review Q1, cl-1.google.dev).
 const el = name => document.getElementById(name);
 const marker = 'synthetic-h14-only:';
 const carried = window.name.startsWith(marker) ? window.name.slice(marker.length) : '';
