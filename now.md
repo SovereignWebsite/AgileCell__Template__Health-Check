@@ -16,3 +16,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T00:44Z: site live at https://health-check.template.sovereignweb.site/ (b759b1a); H17 and H12 done; set-up guide uses the new origin.
 - 2026-12-12T21:16Z: Dinis: a ChatGPT team joins through branches and PRs; the conductor routes each PR to its keeper for review and merge (charter rule). Hourly check updated.
 - 2026-12-12T21:19Z: Dinis: use the projects we have; the health check's client goes in sovereign-web-platform (H18 done). The key question is permissions per use case (Gmail, and the CRM alike).
+- 2026-12-12T21:37Z: Dinis: ChatGPT's commits may be unsigned on its branches and PRs; keepers land them on dev as a signed squash (charter).
