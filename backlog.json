@@ -79,8 +79,9 @@
       "what": "Google back end imports the G17 library (/api/v0/v0.1/v0.1.0/index.mjs, integrity from its manifest) instead of its own copies (review H2)",
       "owner": "cl-1.google.conductor",
       "needs": "G17 push, which waits on Dinis's yes in cl-1.google.dev's session",
-      "status": "todo",
-      "asked": "2026-12-11T22:25Z"
+      "status": "doing",
+      "asked": "2026-12-11T22:25Z",
+      "note": "Google mode live, Site__Template__Health-Check f59bd5b; code review PASS (Site__Agent__Dev 16f6bc3); live test by Dinis pending"
     },
     {
       "id": "H15",
@@ -132,6 +133,20 @@
       "status": "todo",
       "asked": "2026-12-12T21:48Z",
       "basis": "Dinis, cl-1.google.conductor's session ~21:47 UTC 12 Dec ('yeah'), twins log CL-20261212-7"
+    },
+    {
+      "id": "H21",
+      "what": "V1 (medium): the site's node tests do not gate the deploy (pages.yml and tools/check.sh do not run them); seed change asked of cl-1.infra; until then the keeper runs them before each landing",
+      "owner": "cl-1.infra (seed)",
+      "status": "todo",
+      "asked": "2026-12-12T22:09Z"
+    },
+    {
+      "id": "H22",
+      "what": "V2 (low): make saveResponse idempotent by response_id (on an ambiguous failure, read and append only if absent; dedupe on read)",
+      "owner": "cl-1.google.conductor",
+      "status": "todo",
+      "asked": "2026-12-12T22:09Z"
     }
   ]
 }

@@ -72,7 +72,7 @@
     },
     {
       "id": "H14",
-      "column": "todo",
+      "column": "doing",
       "what": "Google back end imports the G17 library (/api/v0/v0.1/v0.1.0/index.mjs, integrity from its"
     },
     {
@@ -104,6 +104,16 @@
       "id": "H20",
       "column": "todo",
       "what": "SGit vault inside the health check: the person's data lives in an SGit vault (encrypted, v"
+    },
+    {
+      "id": "H21",
+      "column": "todo",
+      "what": "V1 (medium): the site's node tests do not gate the deploy (pages.yml and tools/check.sh do"
+    },
+    {
+      "id": "H22",
+      "column": "todo",
+      "what": "V2 (low): make saveResponse idempotent by response_id (on an ambiguous failure, read and a"
     }
   ]
 }
