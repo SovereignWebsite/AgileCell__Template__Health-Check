@@ -9,3 +9,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-11T22:25Z: Semgrep scan of 4b45fb3 passed with a signed attestation (Site__Platform__Semgrep 74d1898); HC-1 and HC-3 folded into H13, HC-2 into H15, HC-4 as H16 for cl-1.infra.
 - 2026-12-11T23:18Z: v0.2 live (746f565): review and scan fixes, 39 tests, live check passes. Re-review and rescan asked.
 - 2026-12-12T00:11Z: docs/google-client-setup.md drafted: steps to switch the site to Google mode and three open points (shared github.io origin, authorised domain, re-verification) for cl-1.gcp.
+- 2026-12-12T00:12Z: cl-1.gcp answered the three open points: custom domain under sovereignweb.site first; github.io would need its own verification; separate Google Cloud project recommended (branding is per project). Two decisions for Dinis, in docs/google-client-setup.md.

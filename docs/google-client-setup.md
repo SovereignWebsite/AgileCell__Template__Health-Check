@@ -14,7 +14,12 @@ For Dinis's morning, with cl-1.gcp checking each step before he clicks. Nothing 
 5. Branding: home https://sovereignwebsite.github.io/Site__Template__Health-Check/, privacy .../privacy/, terms .../terms/ (all live).
 6. Send the client ID (public) to cl-1.google.conductor; it goes in site/js/config.js, the page CSP gains https://accounts.google.com/gsi/client in script-src, and the first real run is with Dinis's own account and test data.
 
-## Open points for cl-1.gcp
-- A. Shared origin: on github.io the origin is sovereignwebsite.github.io for every project site of the organisation, so any of them could use this client. The cell's own rule (charter) prefers one origin per client. Options: accept it for the demo, or give the site a custom domain (cl-1.infra, DNS and certificate) before the client is made.
-- B. Authorised domain: whether Google accepts sovereignwebsite.github.io as an authorised domain for branding, or needs a domain the owner verifies. Not checked.
-- C. Re-verification of sovereign-web-platform when the drive scopes are added (G4).
+## cl-1.gcp's answers (00:12Z, from Google's pages read 00:12Z; recorded in Site__Agent__GCP cl-1/gcp/clients.json "answers")
+- A. Custom domain first. An origin is scheme and host only, so https://sovereignwebsite.github.io would let every SovereignWebsite project site use the client and, if app data is per project (still untested), read the key blob. Use a host under sovereignweb.site, made by cl-1.infra.
+- B. Authorised domains must be the top private domain of every origin and of the home, privacy and terms links, verified in Search Console; github.io is a public suffix, so sovereignwebsite.github.io would need its own verification and would put branding into draft. A sovereignweb.site host avoids this: already authorised and verified on sovereign-web-platform.
+- C. Non-sensitive scopes alone need no verification. But branding is per project: health-check home, privacy and terms would replace the Sovereign Web Platform branding, force brand re-verification and change what AWS platform users see. cl-1.gcp recommends a separate Google Cloud project for the health check (own branding, own app data); the alternative keeps the project's branding (users see "Sovereign Web Platform"). Keep the Sheets API (with drive.file it works on files the app made); use the GIS token client, not the legacy implicit flow.
+
+## Decisions for Dinis (cl-1.gcp puts C to him)
+1. A host under sovereignweb.site for the site (name to choose; cl-1.infra makes DNS and certificate on his word in its session).
+2. A separate Google Cloud project for the health check (recommended) or keep sovereign-web-platform's branding.
+Steps 1, 4 and 5 above change with these answers; the site code does not.
