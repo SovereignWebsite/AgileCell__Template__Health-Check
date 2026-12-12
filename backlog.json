@@ -96,6 +96,21 @@
       "owner": "cl-1.infra (IaC seed, every site)",
       "status": "todo",
       "asked": "2026-12-11T22:25Z"
+    },
+    {
+      "id": "H17",
+      "what": "Custom domain health-check.template.sovereignweb.site (proposed) for the site, as its OAuth origin",
+      "owner": "cl-1.infra",
+      "needs": "Dinis's word in cl-1.infra's session",
+      "status": "todo",
+      "asked": "2026-12-12T00:13Z"
+    },
+    {
+      "id": "H18",
+      "what": "Google Cloud project for the health check: separate (recommended by cl-1.gcp) or sovereign-web-platform",
+      "owner": "Dinis",
+      "status": "todo",
+      "asked": "2026-12-12T00:13Z"
     }
   ]
 }

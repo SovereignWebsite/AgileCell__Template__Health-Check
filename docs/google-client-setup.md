@@ -20,6 +20,6 @@ For Dinis's morning, with cl-1.gcp checking each step before he clicks. Nothing 
 - C. Non-sensitive scopes alone need no verification. But branding is per project: health-check home, privacy and terms would replace the Sovereign Web Platform branding, force brand re-verification and change what AWS platform users see. cl-1.gcp recommends a separate Google Cloud project for the health check (own branding, own app data); the alternative keeps the project's branding (users see "Sovereign Web Platform"). Keep the Sheets API (with drive.file it works on files the app made); use the GIS token client, not the legacy implicit flow.
 
 ## Decisions for Dinis (cl-1.gcp puts C to him)
-1. A host under sovereignweb.site for the site (name to choose; cl-1.infra makes DNS and certificate on his word in its session).
-2. A separate Google Cloud project for the health check (recommended) or keep sovereign-web-platform's branding.
-Steps 1, 4 and 5 above change with these answers; the site code does not.
+1. Origin settled by cl-1.decisions (Site__Agent__Decisions site/requests/cl-1.gcp/2026-12-12__health-check-oauth-client-project.json, 00:13:09Z): a host under sovereignweb.site. Proposed to cl-1.infra (00:13Z): health-check.template.sovereignweb.site; DNS needs Dinis's word in cl-1.infra's session; the name is his to change.
+2. With Dinis (via cl-1.maestro, item 14, answered in cl-1.gcp's session): a separate Google Cloud project for the health check (recommended) or keep sovereign-web-platform's branding.
+Steps 1 and 5 are on hold until then (cl-1.gcp). Steps 1, 4 and 5 above change with these answers; the site code does not.

@@ -84,6 +84,16 @@
       "id": "H16",
       "column": "todo",
       "what": "Semgrep HC-4: seeded workflows use 9 GitHub Actions by tag, not commit hash"
+    },
+    {
+      "id": "H17",
+      "column": "todo",
+      "what": "Custom domain health-check.template.sovereignweb.site (proposed) for the site, as its OAut"
+    },
+    {
+      "id": "H18",
+      "column": "todo",
+      "what": "Google Cloud project for the health check: separate (recommended by cl-1.gcp) or sovereign"
     }
   ]
 }
