@@ -124,6 +124,14 @@
       "status": "doing",
       "asked": "2026-12-12T21:45Z",
       "basis": "Dinis in cl-1.google.conductor's session ~21:55 UTC 12 Dec"
+    },
+    {
+      "id": "H20",
+      "what": "SGit vault inside the health check: the person's data lives in an SGit vault (encrypted, versioned, readable only by them) stored in their own Google account (vault files in Drive, key wrapped in app data); the sheet becomes an optional view; sharing with a doctor becomes sharing a vault. Brief first.",
+      "owner": "cl-1.google.conductor (brief), then cl-1.google.dev",
+      "status": "todo",
+      "asked": "2026-12-12T21:48Z",
+      "basis": "Dinis, cl-1.google.conductor's session ~21:47 UTC 12 Dec ('yeah'), twins log CL-20261212-7"
     }
   ]
 }

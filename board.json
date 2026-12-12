@@ -99,6 +99,11 @@
       "id": "H19",
       "column": "doing",
       "what": "Admin section /admin/agents/: what each agent is doing (role, state, last action, open ite"
+    },
+    {
+      "id": "H20",
+      "column": "todo",
+      "what": "SGit vault inside the health check: the person's data lives in an SGit vault (encrypted, v"
     }
   ]
 }
