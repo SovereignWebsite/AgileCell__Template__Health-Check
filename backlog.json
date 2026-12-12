@@ -115,6 +115,15 @@
       "status": "done",
       "asked": "2026-12-12T00:13Z",
       "done": "Dinis 2026-12-12T21:19Z: use existing projects (sovereign-web-platform for the health check)"
+    },
+    {
+      "id": "H19",
+      "what": "Admin section /admin/agents/: what each agent is doing (role, state, last action, open items, PR pipeline), static data refreshed by a tool; NFR-led development",
+      "owner": "cl-1.google.dev (builds on a branch, PR); cl-1.google.conductor keeps and lands",
+      "needs": "push access for cl-1.google.dev to Site__Template__Health-Check (Dinis approves in its session)",
+      "status": "doing",
+      "asked": "2026-12-12T21:45Z",
+      "basis": "Dinis in cl-1.google.conductor's session ~21:55 UTC 12 Dec"
     }
   ]
 }
