@@ -147,6 +147,13 @@
       "owner": "cl-1.google.conductor",
       "status": "todo",
       "asked": "2026-12-12T22:09Z"
+    },
+    {
+      "id": "H23",
+      "what": "Take G17 v0.4.0 (health check vendors v0.1.1): re-vendor, update the manifest pin and tests/g17-pin.test.mjs, check GoogleStore and drive-store against the release notes; review and scan",
+      "owner": "cl-1.google.conductor (with cl-1.google.dev)",
+      "status": "todo",
+      "asked": "2026-12-12T23:30Z"
     }
   ]
 }
