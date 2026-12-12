@@ -12,7 +12,7 @@ The homepage explained the storage model, but opened with an article. The intera
 
 ![The original Health Check homepage with its test data warning and links to Check, Demo and How it works.](homepage.webp)
 
-The tester chose Google mode, signed in and approved access to the app data folder and the specific Drive files the app uses. The original form reported a save. Its summary counted 18 completed answers across five sections and four encrypted answers.
+The tester chose Google mode, signed in and approved access to the app data folder and the specific Drive files the app uses. The original form reported a save. Its summary counted 18 completed answers across five sections and four encrypted answers. The history averages cover only the 14 readable answers: the four confidential ones are stored encrypted and are not decrypted to build the history view.
 
 ![The original form reports a save, 18 answers and four confidential answers encrypted.](summary.webp)
 
@@ -27,7 +27,7 @@ This is evidence of the flow in one browser session. It does not establish recov
 | Place | What belongs there | What the tester should see |
 | --- | --- | --- |
 | Google Sheets | A header and one row per saved check | The original form encrypts four answers. The newer visit encrypts all 18. Identifiers, labels and times remain readable. |
-| Drive app data | A reference to the spreadsheet and a wrapped recovery key | The names and presence of the files. The key and passphrase stay out of the inspector. |
+| Drive app data | A reference to the spreadsheet and the person's encryption key, wrapped with their passphrase or recovery phrase | The names and presence of the files. The key and passphrase stay out of the inspector. |
 | Browser | Unlocked answers and local exports | A JSON or CSV preview generated from unlocked history. Neither format is a separate upload. |
 | Shared report | A separate readable file, only after confirmation | Selected answers only. Removing access cannot recall copies already taken. |
 
