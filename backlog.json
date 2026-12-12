@@ -102,8 +102,9 @@
       "what": "Custom domain health-check.template.sovereignweb.site (proposed) for the site, as its OAuth origin",
       "owner": "cl-1.infra",
       "needs": "Dinis's word in cl-1.infra's session",
-      "status": "todo",
-      "asked": "2026-12-12T00:13Z"
+      "status": "doing",
+      "asked": "2026-12-12T00:13Z",
+      "note": "Dinis said yes in cl-1.infra's session; IaC 6e6c7eb (2026-12-12T00:16Z); waiting on DNS and certificate; then site/CNAME, og:url and canonical move to the host (cl-1.google.conductor)"
     },
     {
       "id": "H18",

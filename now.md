@@ -12,3 +12,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T00:12Z: cl-1.gcp answered the three open points: custom domain under sovereignweb.site first; github.io would need its own verification; separate Google Cloud project recommended (branding is per project). Two decisions for Dinis, in docs/google-client-setup.md.
 - 2026-12-12T00:13Z: origin settled by cl-1.decisions (host under sovereignweb.site); health-check.template.sovereignweb.site proposed to cl-1.infra (H17); project with Dinis (H18).
 - 2026-12-12T00:15Z: Dinis: every site gets its own DNS name (charter rule); he is nudging cl-1.infra.
+- 2026-12-12T00:16Z: health-check.template.sovereignweb.site on its way (IaC 6e6c7eb, Dinis's yes in cl-1.infra's session); not resolving yet. Next wake: once it resolves, set site/CNAME and move og:url and canonical.
