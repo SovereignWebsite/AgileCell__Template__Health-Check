@@ -7,6 +7,7 @@ All of a person's data is stored only in their own Google account (their spreads
 A sovereign health check: a questionnaire site, served as static files from GitHub Pages (Site__Template__Health-Check), whose answers live in the person's own Google Sheets and Drive app data. A full end-to-end template others can clone. Basis: Dinis's voice note in cl-1.maestro's session ~16:16 UTC 11 Dec (memo Site__Agent__Maestro__Claude__1 f0f30c8); repository names chosen by Dinis ~16:28 UTC.
 
 ## Rules
+- Every site gets its own DNS name under sovereignweb.site, never only a github.io address. Dinis Cruz, 2026-12-12 00:15Z, in cl-1.google.conductor's session: "Yes, all these sites need to have their own DNS name, because or else we're tying into the top level."
 - Demos use synthetic users and test data only; the site says: a template, not medical advice; please enter test data; your data stays in your own Google account.
 - Its own OAuth sign-in client (Dinis, in cl-1.google.conductor's session, 11 Dec ~21:05 UTC, as transcribed); scopes openid, email, profile, drive.appdata, drive.file only; tokens in browser memory only; no analytics, third-party scripts or cookies.
 - A demo mode runs the whole flow with an in-page twin of Sheets and app data, so the site works before any Google client exists.
