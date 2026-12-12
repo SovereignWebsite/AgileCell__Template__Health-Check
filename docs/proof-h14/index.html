@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Health Check | Recovery test</title>
+<style>
+:root{color-scheme:light dark;--ink:#153448;--accent:#026a5b;--soft:#e6f4f0;--line:#c8dcd9;--paper:white}
+@media(prefers-color-scheme:dark){:root{--ink:#eef4f7;--accent:#84dfc5;--soft:#0d232b;--line:#3b5858;--paper:#152e36}}
+*{box-sizing:border-box}body{margin:0;background:var(--soft);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}
+main{max-width:44rem;margin:clamp(1rem,6vw,4rem) auto;background:var(--paper);padding:clamp(1rem,5vw,2.5rem);border-top:5px solid var(--accent)}
+small,strong{color:var(--accent)}small{font-weight:700;letter-spacing:.12em}h1{margin:.35em 0;font-size:clamp(1.75rem,6vw,2.5rem);letter-spacing:-.04em;line-height:1.15}
+dl{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.4rem 0}dl div{flex:1 1 9rem;padding:1rem;background:var(--soft)}
+dt{font-size:.9rem}dd{margin:0;font-weight:750;font-size:2rem;color:var(--accent)}ul{padding-left:1.25rem}li{margin:.35rem 0}
+button{font:inherit;background:var(--accent);color:var(--paper);font-weight:700;padding:.8rem 1.2rem;border:0;border-radius:.3rem;cursor:pointer}button:disabled{opacity:.65}
+footer{border-top:1px solid var(--line);margin-top:1.6rem;font-size:.9rem}#status{font-weight:650;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<small>H14 &nbsp; / &nbsp; LOCAL TEST</small>
+<h1>Health Check recovery</h1>
+<p>Browser encryption with the released G17 library. Google sign-in, Drive and Sheets are simulated. All answers are fictional.</p>
+<p id="status" role="status">Checking the release files…</p>
+<dl>
+<div><dt>Answers restored</dt><dd id="answers">…</dd></div>
+<div><dt>Encrypted answers</dt><dd id="encrypted">…</dd></div>
+<div><dt>Rows after retry</dt><dd id="rows">…</dd></div>
+</dl>
+<ul id="checks"></ul>
+<button id="repeat" type="button" disabled>Reload and recover</button>
+<footer><p>Reload clears the JavaScript session. Only the synthetic sheet and wrapped key record carry over in memory. The test uses a fixed public phrase for this fixture. No live account, real data or web storage is needed.</p></footer>
+</main>
+<script type="module" src="./page.mjs"></script>
+</body>
+</html>
