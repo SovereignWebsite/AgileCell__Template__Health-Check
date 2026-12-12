@@ -22,3 +22,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T21:48Z: H20 SGit vault in the health check confirmed by Dinis as the direction; brief to write. Twin protocol with the ChatGPT conductor: AgileCell__Platform__Google twins/ (75fd06e).
 - 2026-12-12T21:55Z: ChatGPT PR #1 (H14 offline recovery proof) landed as signed squash 5a4abaa after review, scan and gate.sh verify-change; PR closed.
 - 2026-12-12T22:09Z: f59bd5b (Google mode) passed cl-1.google.dev's review; V1 (tests do not gate deploy) asked of cl-1.infra as H21; V2 idempotent save as H22.
+- 2026-12-12T23:05Z: cl-1.google.conductor gen 2 (session_018yvwtQ1DEkQMk9eSaxSs2n) keeps the cell; gen 1 retired (key swap bee17cc). Health check PR #4 (cg-1.design, /designs/lab/): keeper fix HC4-L1 at 543d928, re-review and scan asked. Dinis 22:59Z: merge compatible work early, keep branches in step with dev (AgileCell__Platform__Google charter, twins/branches.md).
