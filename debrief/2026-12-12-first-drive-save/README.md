@@ -12,7 +12,7 @@ The homepage explained the storage model, but opened with an article. The intera
 
 ![The original Health Check homepage with its test data warning and links to Check, Demo and How it works.](homepage.webp)
 
-The tester chose Google mode, signed in and approved access to the app data folder and the specific Drive files the app uses. The original form reported a save. Its summary counted 18 completed answers across five sections and four encrypted answers. The history averages cover only the 14 readable answers: the four confidential ones are stored encrypted and are not decrypted to build the history view.
+The tester chose Google mode, signed in and approved access to the app data folder and the specific Drive files the app uses. The original form reported a save. Its summary counted 18 completed answers across five sections and four encrypted answers. The history averages cover only the 14 readable answers: the four confidential ones are stored encrypted and are left out of the averages.
 
 ![The original form reports a save, 18 answers and four confidential answers encrypted.](summary.webp)
 
