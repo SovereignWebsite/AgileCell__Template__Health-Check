@@ -62,8 +62,9 @@
       "id": "H12",
       "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io project path",
       "owner": "cl-1.infra (seed) or this cell",
-      "status": "doing",
-      "note": "seeded page links now relative (746f565); build.mjs injection is cl-1.infra's item 14"
+      "status": "done",
+      "note": "seeded page links now relative (746f565); build.mjs injection is cl-1.infra's item 14",
+      "done": "fixed by the custom domain (root-absolute links resolve)"
     },
     {
       "id": "H13",
@@ -102,9 +103,10 @@
       "what": "Custom domain health-check.template.sovereignweb.site (proposed) for the site, as its OAuth origin",
       "owner": "cl-1.infra",
       "needs": "Dinis's word in cl-1.infra's session",
-      "status": "doing",
+      "status": "done",
       "asked": "2026-12-12T00:13Z",
-      "note": "Dinis said yes in cl-1.infra's session; IaC 6e6c7eb (2026-12-12T00:16Z); waiting on DNS and certificate; then site/CNAME, og:url and canonical move to the host (cl-1.google.conductor)"
+      "note": "Dinis said yes in cl-1.infra's session; IaC 6e6c7eb (2026-12-12T00:16Z); waiting on DNS and certificate; then site/CNAME, og:url and canonical move to the host (cl-1.google.conductor)",
+      "done": "live at https://health-check.template.sovereignweb.site/ (Site__Template__Health-Check b759b1a; HTTPS from 00:41 UTC); all pages 200, version bar CSS 200, live check 18 of 18"
     },
     {
       "id": "H18",

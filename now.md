@@ -13,3 +13,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-12-12T00:13Z: origin settled by cl-1.decisions (host under sovereignweb.site); health-check.template.sovereignweb.site proposed to cl-1.infra (H17); project with Dinis (H18).
 - 2026-12-12T00:15Z: Dinis: every site gets its own DNS name (charter rule); he is nudging cl-1.infra.
 - 2026-12-12T00:16Z: health-check.template.sovereignweb.site on its way (IaC 6e6c7eb, Dinis's yes in cl-1.infra's session); not resolving yet. Next wake: once it resolves, set site/CNAME and move og:url and canonical.
+- 2026-12-12T00:44Z: site live at https://health-check.template.sovereignweb.site/ (b759b1a); H17 and H12 done; set-up guide uses the new origin.

@@ -10,8 +10,8 @@ For Dinis's morning, with cl-1.gcp checking each step before he clicks. Nothing 
 1. Project: sovereign-web-platform (374618197906), unless cl-1.gcp advises otherwise (open: does adding drive scopes to the already verified app need re-verification; backlog G4 in AgileCell__Platform__Google).
 2. APIs: enable the Google Drive API and the Google Sheets API.
 3. Data access: add drive.appdata and drive.file.
-4. Clients: a new Web client "health-check", Authorised JavaScript origin https://sovereignwebsite.github.io (an origin has no path; note that every SovereignWebsite github.io site shares this origin, see open point A). No redirect URI (token model).
-5. Branding: home https://sovereignwebsite.github.io/Site__Template__Health-Check/, privacy .../privacy/, terms .../terms/ (all live).
+4. Clients: a new Web client "health-check", Authorised JavaScript origin https://health-check.template.sovereignweb.site (live with HTTPS from 00:41 UTC 12 Dec). No redirect URI (token model).
+5. Branding (on hold until the project decision): home https://health-check.template.sovereignweb.site/, privacy .../privacy/, terms .../terms/ (all live).
 6. Send the client ID (public) to cl-1.google.conductor; it goes in site/js/config.js, the page CSP gains https://accounts.google.com/gsi/client in script-src, and the first real run is with Dinis's own account and test data.
 
 ## cl-1.gcp's answers (00:12Z, from Google's pages read 00:12Z; recorded in Site__Agent__GCP cl-1/gcp/clients.json "answers")

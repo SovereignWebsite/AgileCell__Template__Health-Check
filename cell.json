@@ -41,5 +41,6 @@
   "record": {
     "charter": "docs/charter.md",
     "plan": "docs/plan.md"
-  }
+  },
+  "site_url": "https://health-check.template.sovereignweb.site/"
 }

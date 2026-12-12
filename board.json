@@ -62,7 +62,7 @@
     },
     {
       "id": "H12",
-      "column": "doing",
+      "column": "done",
       "what": "Seeded root-absolute links (/start/, /assets/sws-version.css) 404 under the github.io proj"
     },
     {
@@ -87,7 +87,7 @@
     },
     {
       "id": "H17",
-      "column": "doing",
+      "column": "done",
       "what": "Custom domain health-check.template.sovereignweb.site (proposed) for the site, as its OAut"
     },
     {
