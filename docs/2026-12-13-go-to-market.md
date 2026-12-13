@@ -30,7 +30,7 @@ All client side, data kept by the person (as in the template: their own Google D
 
 "For a domain for now, let's host it on health.sovereignty.web.site" (as transcribed from speech). Read as health.sovereignweb.site, following the sites' existing pattern (sovereignweb.site); to be confirmed by Dinis.
 
-## Update (Dinis, about 13:15Z)
+## Update (Dinis, 13:23Z; first written as about 13:15Z, corrected from cl-1.maestro's reading of the event at source)
 
 - The template keeps evolving: ChatGPT continues working on it; "keep merging them". The template is "our kind of more advanced stuff" for exploring this data set; the go-to-market work goes into the new cell.
 - Start the go-to-market agile cell now and onboard its agents, to create the websites.
