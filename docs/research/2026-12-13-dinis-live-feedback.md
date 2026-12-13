@@ -45,3 +45,11 @@ Held for Dinis's word (Google data rules): storing pains in the saved check (a n
 ### After the meeting
 
 Doctor section build (from C4), pains saved with the check (Dinis's word on the sheet change), the semantic graph fed by real answers, and the open decisions in 2026-12-13-round-1.md (round 7, "For Dinis").
+
+## The demo story (Dinis, about 10:27Z, from his ChatGPT thread: "spot on")
+
+1. The patient answers a question. 2. Digital Me changes immediately. 3. The patient selects a painful area directly on the body. 4. The questionnaire adapts. 5. The patient shares selected information. 6. The doctor opens the same Digital Me and explores the history. 7. The doctor adjusts the questionnaire and mappings for future visits.
+
+"The real proposition for the doctor is that the consultation starts before the patient enters the room." The question for the doctor at the end: "If your patients arrived with this already completed, what would you want to know about them before you saw them?" His answer drives the next iteration.
+
+State at 10:30Z: steps 1, 2, 3 and 5 live; step 4 (questions added for a marked area, gen4/adapt-to-pain) and step 6 (a /doctor/ page opened from a link in the shared report, the data only in the part after #, with history and the same body figure, gen4/doctor-view) being built; step 7: /admin/digital-me/ live, linked from the doctor view.
