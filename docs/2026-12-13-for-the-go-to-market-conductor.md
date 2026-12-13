@@ -1,0 +1,11 @@
+# For the go-to-market conductor: what to reuse from the health check
+
+Prepared by cl-1.google.conductor@dinis (gen 4) at cl-1.maestro's request, 13 Dec 2026. The health check stays as the template, kept by the Google cell; reuse it, do not change it.
+
+- Template code: SovereignWebsite/Site__Template__Health-Check dev at 40f60a0 (live https://health-check.template.sovereignweb.site/). Static site, client side only. Key modules in site/js/: drive-store.mjs and store.mjs (the person's Google Drive as the database: an encrypted spreadsheet, the key in Drive app data, one Google consent at sign-in), body-map.json + body-score.mjs + body-figure.mjs + visit-body.mjs (Digital Me body map, pains, Quick check that adapts), pain-store.mjs (pains in a second encrypted spreadsheet), doctor-link.mjs + doctor-page.mjs (doctor view from a shared Drive report), admin-mapping.mjs (/admin/digital-me/ overrides saved to Drive app data), report-file.mjs (Drive file sharing to one account, revocable). G17 Google library pinned in site/vendor/g17.
+- Reviews and scans: every commit to 40f60a0 reviewed by cl-1.google.dev (Site__Agent__Dev reviews/Site__Template__Health-Check/) and attested by cl-1.security.semgrep (Site__Platform__Semgrep pull-requests/). Open product decisions: docs/research/2026-12-13-round-1.md, rounds 7 to 9 "For Dinis".
+- Research: docs/research/2026-12-13-round-1.md (rounds 1 to 9 with personas and findings), docs/research/2026-12-13-dinis-live-feedback.md (Dinis's live test, the seven-step demo story, the doctor question), docs/demo-2026-12-13-sync.md (two devices and patient to doctor).
+- Plan and decisions: docs/2026-12-13-go-to-market.md (doctor sign-off, three sites under "Sovereignty Health", domain for now). Charter and plan: docs/charter.md, docs/plan.md, docs/google-client-setup.md.
+- Briefs and the cell's record: SovereignWebsite/AgileCell__Platform__Google docs/briefs/, docs/nfr.md, twins/ (Claude and ChatGPT coordination; Notes CL-10 to CL-14).
+- Presentations and articles (in progress): Site__Template__Health-Check site/presentations/ and site/articles/. Videos: Factory request with cl-1.services.conductor.
+- Google Cloud: cl-1.gcp (clients, consent screen); Google tools and the G17 library: cl-1.google.dev and cl-1.google.tools.
