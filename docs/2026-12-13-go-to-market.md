@@ -29,3 +29,11 @@ All client side, data kept by the person (as in the template: their own Google D
 ## Domain (Dinis, about 13:12Z)
 
 "For a domain for now, let's host it on health.sovereignty.web.site" (as transcribed from speech). Read as health.sovereignweb.site, following the sites' existing pattern (sovereignweb.site); to be confirmed by Dinis.
+
+## Update (Dinis, about 13:15Z)
+
+- The template keeps evolving: ChatGPT continues working on it; "keep merging them". The template is "our kind of more advanced stuff" for exploring this data set; the go-to-market work goes into the new cell.
+- Start the go-to-market agile cell now and onboard its agents, to create the websites.
+- A fourth website: supplements. People come in, add the supplements they take, add photos, add analysis, "and then we can kind of start taking it from there". Earlier MVPs exist; Dinis needs it "as a service" himself; "also very valuable".
+
+So the go-to-market sites are four: Digital Me, Knee score, Health metrics, Supplements, under the "Sovereignty Health" umbrella (working name).
