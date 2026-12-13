@@ -25,3 +25,7 @@ Three official websites, branded and sponsored by Risk Mandate and OmniHealth ("
 3. Health metrics: a data store for blood reports and other data points the person can provide.
 
 All client side, data kept by the person (as in the template: their own Google Drive, signed off by the doctor). New repositories, sites and sessions go through cl-1.maestro and the Factory; the newsroom writes about it.
+
+## Domain (Dinis, about 13:12Z)
+
+"For a domain for now, let's host it on health.sovereignty.web.site" (as transcribed from speech). Read as health.sovereignweb.site, following the sites' existing pattern (sovereignweb.site); to be confirmed by Dinis.
